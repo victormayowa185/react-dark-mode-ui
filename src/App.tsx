@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { ThemeProvider, useTheme, Button } from './index';
 import './styles/global.css';
 
