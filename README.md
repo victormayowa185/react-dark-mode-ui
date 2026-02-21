@@ -1,3 +1,6 @@
+# react-dark-mode-ui
+A lightweight, accessible React component library with built‑in dark mode support. Built with TypeScript and CSS variables for easy customization.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
